@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description:
-    "Premium aluminium gates, window frames, railings and architectural aluminium products — built to last.",
+    "Premium aluminium gates, window frames and architectural aluminium products — built to last.",
   metadataBase: new URL(SITE_URL),
   openGraph: {
     type: "website",

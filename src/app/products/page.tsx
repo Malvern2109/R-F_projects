@@ -5,16 +5,15 @@ import { PRODUCTS } from "@/lib/constants";
 import type { ProductCategory } from "@/types";
 
 export const metadata: Metadata = {
-  title: "Products | R&f Projects",
+  title: "Products | Alunite Projects",
   description:
-    "Browse our full range of premium aluminium gates, window frames, doors, railings, and custom fabrication work.",
+    "Browse our full range of premium aluminium gates, window frames, doors and custom fabrication work.",
 };
 
 const CATEGORY_LABELS: Record<ProductCategory, string> = {
   "gates":         "Gates",
   "window-frames": "Window Frames",
   "doors":         "Doors",
-  "railings":      "Railings",
   "custom":        "Custom",
 };
 
@@ -22,7 +21,6 @@ const CATEGORY_ICONS: Record<ProductCategory, string> = {
   "gates":         "🚪",
   "window-frames": "🪟",
   "doors":         "🚪",
-  "railings":      "🔩",
   "custom":        "⚙️",
 };
 

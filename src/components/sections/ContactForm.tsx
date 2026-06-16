@@ -35,7 +35,7 @@ export default function ContactForm() {
 
     // Build a nicely formatted WhatsApp message
     const message = [
-      `👋 *New Quote Request — R&f Projects Website*`,
+      `👋 *New Quote Request — Alunite Projects Website*`,
       ``,
       `*Name:* ${form.name}`,
       `*Email:* ${form.email}`,
@@ -70,7 +70,7 @@ export default function ContactForm() {
           <h2 className="text-3xl font-bold text-slate-900 mb-3">WhatsApp Opened!</h2>
           <p className="text-slate-500 mb-3">
             Your message has been pre-filled in WhatsApp. Just hit <strong>Send</strong> to
-            submit your quote request to R&amp;f Projects.
+            submit your quote request to Alunite Projects.
           </p>
           <p className="text-slate-400 text-sm mb-8">
             Didn&apos;t open automatically?{" "}
@@ -234,7 +234,6 @@ export default function ContactForm() {
                   <option value="Aluminium Gates">Aluminium Gates</option>
                   <option value="Window Frames">Window Frames</option>
                   <option value="Aluminium Doors">Aluminium Doors</option>
-                  <option value="Railings & Balustrades">Railings &amp; Balustrades</option>
                   <option value="Custom Aluminium Fabrication">Custom Aluminium Fabrication</option>
                   <option value="Other / Not Sure">Other / Not Sure</option>
                 </select>
@@ -265,7 +264,7 @@ export default function ContactForm() {
 
               <p className="text-center text-xs text-slate-400">
                 Submitting will open WhatsApp with your message pre-filled. Your details go
-                directly to R&amp;f Projects — no middleman.
+                directly to Alunite Projects — no middleman.
               </p>
             </form>
           </div>

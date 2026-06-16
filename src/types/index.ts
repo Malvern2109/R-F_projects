@@ -4,7 +4,6 @@ export type ProductCategory =
   | "gates"
   | "window-frames"
   | "doors"
-  | "railings"
   | "custom";
 
 export interface Product {

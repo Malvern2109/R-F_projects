@@ -4,7 +4,7 @@ import type { GalleryItem, ProductCategory } from "@/types";
 
 export const metadata: Metadata = {
   title: "Gallery",
-  description: "Browse photos of our completed aluminium gate, window frame, and railing projects.",
+  description: "Browse photos of our completed aluminium gates, doors and window frame projects.",
 };
 
 const GALLERY_ITEMS: GalleryItem[] = [
@@ -20,10 +20,6 @@ const GALLERY_ITEMS: GalleryItem[] = [
   { id: "10", src: "/images/gallery/gallery-10.jpeg", alt: "Aluminium project 10", category: "doors" },
   { id: "11", src: "/images/gallery/gallery-11.jpeg", alt: "Aluminium project 11", category: "doors" },
   { id: "12", src: "/images/gallery/gallery-12.jpeg", alt: "Aluminium project 12", category: "doors" },
-  { id: "13", src: "/images/gallery/gallery-13.jpeg", alt: "Aluminium project 13", category: "railings" },
-  { id: "14", src: "/images/gallery/gallery-14.jpeg", alt: "Aluminium project 14", category: "railings" },
-  { id: "15", src: "/images/gallery/gallery-15.jpeg", alt: "Aluminium project 15", category: "railings" },
-  { id: "16", src: "/images/gallery/gallery-16.jpeg", alt: "Aluminium project 16", category: "railings" },
   { id: "17", src: "/images/gallery/gallery-17.jpeg", alt: "Aluminium project 17", category: "custom" },
   { id: "18", src: "/images/gallery/gallery-18.jpeg", alt: "Aluminium project 18", category: "custom" },
   { id: "19", src: "/images/gallery/gallery-19.jpeg", alt: "Aluminium project 19", category: "custom" },
@@ -33,7 +29,6 @@ const GALLERY_ITEMS: GalleryItem[] = [
   { id: "23", src: "/images/gallery/gallery-23.jpeg", alt: "Aluminium project 23", category: "window-frames" },
   { id: "24", src: "/images/gallery/gallery-24.jpeg", alt: "Aluminium project 24", category: "doors" },
   { id: "25", src: "/images/gallery/gallery-25.jpeg", alt: "Aluminium project 25", category: "doors" },
-  { id: "26", src: "/images/gallery/gallery-26.jpeg", alt: "Aluminium project 26", category: "railings" },
   { id: "27", src: "/images/gallery/gallery-27.jpeg", alt: "Aluminium project 27", category: "custom" },
   { id: "28", src: "/images/gallery/gallery-28.jpeg", alt: "Aluminium project 28", category: "custom" },
   { id: "29", src: "/images/gallery/gallery-29.jpg",  alt: "Aluminium project 29", category: "gates" },
@@ -42,14 +37,11 @@ const GALLERY_ITEMS: GalleryItem[] = [
   { id: "32", src: "/images/gallery/gallery-32.webp", alt: "Aluminium project 32", category: "window-frames" },
   { id: "33", src: "/images/gallery/gallery-33.jpg",  alt: "Aluminium project 33", category: "doors" },
   { id: "34", src: "/images/gallery/gallery-34.webp", alt: "Aluminium project 34", category: "doors" },
-  { id: "35", src: "/images/gallery/gallery-35.webp", alt: "Aluminium project 35", category: "railings" },
-  { id: "36", src: "/images/gallery/gallery-36.webp", alt: "Aluminium project 36", category: "railings" },
   { id: "37", src: "/images/gallery/gallery-37.webp", alt: "Aluminium project 37", category: "custom" },
   { id: "38", src: "/images/gallery/gallery-38.jpeg", alt: "Aluminium project 38", category: "custom" },
   { id: "39", src: "/images/gallery/gallery-39.jpeg", alt: "Aluminium project 39", category: "gates" },
   { id: "40", src: "/images/gallery/gallery-40.jpeg", alt: "Aluminium project 40", category: "window-frames" },
   { id: "41", src: "/images/gallery/gallery-41.jpeg", alt: "Aluminium project 41", category: "doors" },
-  { id: "42", src: "/images/gallery/gallery-42.jpeg", alt: "Aluminium project 42", category: "railings" },
   { id: "43", src: "/images/gallery/gallery-43.jpeg", alt: "Aluminium project 43", category: "custom" },
   { id: "44", src: "/images/gallery/gallery-44.jpeg", alt: "Aluminium project 44", category: "custom" },
 ];
@@ -58,7 +50,6 @@ const CATEGORY_LABELS: Record<ProductCategory, string> = {
   "gates":         "Gates",
   "window-frames": "Window Frames",
   "doors":         "Doors",
-  "railings":      "Railings",
   "custom":        "Custom",
 };
 

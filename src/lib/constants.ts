@@ -1,7 +1,7 @@
 import type { NavLink, Product } from "@/types";
 
-export const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME ?? "R&f Projects";
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://rfprojects.co.zw";
+export const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME ?? "Alunite Proect";
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://aluniteprojects.co.zw";
 
 // ─── Navigation ──────────────────────────────────────────────────────────────
 
@@ -64,31 +64,6 @@ export const PRODUCTS: Product[] = [
       "Fixed, casement & sliding options",
     ],
     finishOptions: ["White", "Anthracite Grey", "Bronze", "Silver", "Custom RAL"],
-    inStock: true,
-  },
-  {
-    id: "3",
-    slug: "railings",
-    name: "Railings & Balustrades",
-    category: "railings",
-    shortDescription: "Modern aluminium railings for staircases, balconies, and terraces.",
-    description:
-      "Elegant and safe aluminium railings crafted to suit both residential and commercial projects. Our modular system allows for fast installation without compromising on aesthetics.",
-    images: [
-      "/images/gallery/gallery-13.jpeg",
-      "/images/gallery/gallery-14.jpeg",
-      "/images/gallery/gallery-15.jpeg",
-      "/images/gallery/gallery-26.jpeg",
-    ],
-    features: [
-      "High load capacity",
-      "Modular system",
-      "Glass infill option",
-      "Easy installation",
-      "Indoor & outdoor use",
-      "Compliant with safety standards",
-    ],
-    finishOptions: ["Matte Black", "Silver", "Anthracite Grey", "Bronze"],
     inStock: true,
   },
   {

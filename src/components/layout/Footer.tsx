@@ -5,7 +5,6 @@ const PRODUCTS_LINKS = [
   { label: "Aluminium Gates", href: "/products/aluminium-gates" },
   { label: "Window Frames", href: "/products/window-frames" },
   { label: "Aluminium Doors", href: "/products/aluminium-doors" },
-  { label: "Railings & Balustrades", href: "/products/railings" },
   { label: "Custom Fabrication", href: "/products/custom-aluminium" },
 ];
 
@@ -119,7 +118,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="mailto:info@rfprojects.co.zw"
+                  href="mailto:aluniteprojects2@gmail.com"
                   className="flex items-center gap-3 text-slate-400 hover:text-white transition-colors"
                 >
                   <span>✉️</span>
