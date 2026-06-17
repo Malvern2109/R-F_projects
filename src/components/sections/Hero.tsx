@@ -74,7 +74,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.25 }}
             className="text-slate-300 text-lg md:text-xl leading-relaxed mb-10 max-w-lg"
           >
-            AluniteProjects manufactures premium aluminium gates, window frames, railings,
+            Alunite Projects manufactures premium aluminium gates, window frames, railings,
             and custom architectural products engineered for durability and designed for beauty.
           </motion.p>
 
