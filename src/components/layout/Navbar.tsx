@@ -47,7 +47,7 @@ export default function Navbar() {
           {/* Logo / Brand */}
           <Link href="/" className="flex items-center gap-2.5 group">
             <div className="w-9 h-9 bg-blue-600 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-blue-500 transition-colors">
-              <span className="text-white font-black text-sm">R&f</span>
+              <span className="text-white font-black text-sm">Alunite Projects</span>
             </div>
             <div>
               <span className="text-lg font-extrabold text-slate-900 tracking-tight leading-none block">
