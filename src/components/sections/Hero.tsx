@@ -19,7 +19,7 @@ export default function Hero() {
       <div className="absolute inset-0 z-0">
         <Image
           src="/images/gallery/gallery-33.jpg"
-          alt="R&f Projects aluminium work"
+          alt="Alunite Projects aluminium work"
           fill
           className="object-cover opacity-50"
           priority
@@ -74,7 +74,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.25 }}
             className="text-slate-300 text-lg md:text-xl leading-relaxed mb-10 max-w-lg"
           >
-            R&amp;F Projects manufactures premium aluminium gates, window frames, railings,
+            AluniteProjects manufactures premium aluminium gates, window frames, railings,
             and custom architectural products engineered for durability and designed for beauty.
           </motion.p>
 
