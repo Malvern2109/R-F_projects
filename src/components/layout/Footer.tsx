@@ -22,7 +22,7 @@ export default function Footer() {
           <div className="lg:col-span-1">
             <Link href="/" className="flex items-center gap-2.5 mb-5 group">
               <div className="w-9 h-9 bg-blue-600 rounded-lg flex items-center justify-center flex-shrink-0">
-                <span className="text-white font-black text-sm">R&f</span>
+                <span className="text-white font-black text-sm">Alunite Projects</span>
               </div>
               <div>
                 <span className="text-white font-extrabold text-lg tracking-tight leading-none block">
@@ -34,7 +34,7 @@ export default function Footer() {
               </div>
             </Link>
             <p className="text-sm leading-relaxed text-slate-400 mb-6">
-              Premium aluminium gates, window frames, doors, railings, and custom
+              Premium aluminium gates, window frames, doors and custom
               architectural products — precision-crafted to last a lifetime.
             </p>
             {/* Social / WhatsApp */}
