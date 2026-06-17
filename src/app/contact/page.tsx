@@ -3,9 +3,9 @@ import Image from "next/image";
 import ContactForm from "@/components/sections/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact | R&f Projects",
+  title: "Contact | Alunite Projects",
   description:
-    "Get in touch with R&f Projects for a free quote on aluminium gates, window frames, doors, railings and custom fabrication.",
+    "Get in touch with Alunite Projects for a free quote on aluminium gates, window frames, doors, railings and custom fabrication.",
 };
 
 const CONTACT_DETAILS = [
@@ -39,7 +39,7 @@ export default function ContactPage() {
       <div className="relative h-64 md:h-80 bg-slate-900 overflow-hidden">
         <Image
           src="/images/gallery/gallery-12.jpeg"
-          alt="R&f Projects contact"
+          alt="Alunite Projects contact"
           fill
           className="object-cover opacity-40"
           priority
@@ -85,7 +85,7 @@ export default function ContactPage() {
         <div className="text-center text-slate-400">
           <p className="text-2xl mb-2">📍</p>
           <p className="text-sm font-medium">Map coming soon</p>
-          <p className="text-xs mt-1">123 Industrial Road, Harare, Zimbabwe</p>
+          <p className="text-xs mt-1">Bishop Gulf Industrial Road, Harare, Zimbabwe</p>
         </div>
       </div>
     </div>

@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!product) return {};
   
   return {
-    title: `${product.name} | R&f Projects`,
+    title: `${product.name} | Alunite Projects`,
     description: product.shortDescription,
   };
 }
@@ -193,7 +193,7 @@ export default async function ProductDetailPage({ params }: Props) {
                   <span>📞</span> +263 778 808 516
                 </p>
                 <p className="flex items-center gap-2">
-                  <span>✉️</span> info@rfprojects.co.zw
+                  <span>✉️</span> info@aluniteprojects.co.zw
                 </p>
                 <p className="flex items-center gap-2">
                   <span>🕐</span> Mon – Fri: 8am – 5pm

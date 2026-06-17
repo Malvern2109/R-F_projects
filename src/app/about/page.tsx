@@ -3,9 +3,9 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "About Us | R&f Projects",
+  title: "About Us | Alunite Projects",
   description:
-    "Learn about R&f Projects — a specialist aluminium fabrication company with over 6 years of experience delivering premium gates, window frames, and railings.",
+    "Learn about Alunite Projects — a specialist aluminium fabrication company with over 6 years of experience delivering premium gates, window frames, and railings.",
 };
 
 const VALUES = [
@@ -49,7 +49,7 @@ const STATS = [
 ];
 
 const MILESTONES = [
-  { year: "2018", event: "R&f Projects founded with a small workshop and a big vision." },
+  { year: "2018", event: "Alunite Projects founded with a small workshop and a big vision." },
   { year: "2019", event: "Expanded into commercial projects — delivering gates and frames for office complexes." },
   { year: "2020", event: "Invested in modern CNC cutting equipment, doubling production capacity." },
   { year: "2022", event: "Reached 400+ completed projects across residential and commercial sectors." },
@@ -64,7 +64,7 @@ export default function AboutPage() {
       <div className="relative h-72 md:h-96 bg-slate-900 overflow-hidden">
         <Image
           src="/images/gallery/gallery-39.jpeg"
-          alt="R&f Projects workshop"
+          alt="Alunite Projects workshop"
           fill
           className="object-cover opacity-40"
           priority
@@ -77,7 +77,7 @@ export default function AboutPage() {
               Who We Are
             </span>
           </div>
-          <h1 className="text-4xl md:text-5xl font-bold text-white">About R&amp;f Projects</h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-white">About Alunite Projects</h1>
         </div>
       </div>
 
@@ -99,7 +99,7 @@ export default function AboutPage() {
             </h2>
             <div className="space-y-4 text-slate-600 leading-relaxed">
               <p>
-                R&amp;F Projects was founded with a simple belief that aluminium fabrication
+                Alunite Projects was founded with a simple belief that aluminium fabrication
                 should combine engineering precision with genuine craftsmanship. Over the past
                 6 years, we have grown from a small workshop into one of Zimbabwe&apos;s trusted
                 aluminium manufacturers.
@@ -122,7 +122,7 @@ export default function AboutPage() {
             <div className="relative aspect-square rounded-2xl overflow-hidden">
               <Image
                 src="/images/gallery/gallery-04.jpeg"
-                alt="R&f Projects work"
+                alt="Alunite Projects work"
                 fill
                 className="object-cover"
                 sizes="(max-width: 768px) 50vw, 25vw"
@@ -131,7 +131,7 @@ export default function AboutPage() {
             <div className="relative aspect-square rounded-2xl overflow-hidden mt-6">
               <Image
                 src="/images/gallery/gallery-08.jpeg"
-                alt="R&f Projects work"
+                alt="Alunite Projects work"
                 fill
                 className="object-cover"
                 sizes="(max-width: 768px) 50vw, 25vw"
@@ -140,7 +140,7 @@ export default function AboutPage() {
             <div className="relative aspect-square rounded-2xl overflow-hidden">
               <Image
                 src="/images/gallery/gallery-15.jpeg"
-                alt="R&f Projects work"
+                alt="Alunite Projects work"
                 fill
                 className="object-cover"
                 sizes="(max-width: 768px) 50vw, 25vw"
@@ -149,7 +149,7 @@ export default function AboutPage() {
             <div className="relative aspect-square rounded-2xl overflow-hidden mt-6">
               <Image
                 src="/images/gallery/gallery-22.jpeg"
-                alt="R&f Projects work"
+                alt="Alunite Projects work"
                 fill
                 className="object-cover"
                 sizes="(max-width: 768px) 50vw, 25vw"

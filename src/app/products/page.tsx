@@ -32,7 +32,7 @@ export default function ProductsPage() {
       <div className="relative h-64 md:h-80 bg-slate-900 overflow-hidden">
         <Image
           src="/images/gallery/gallery-07.jpeg"
-          alt="R&f Projects products"
+          alt="Alunite Projects products"
           fill
           className="object-cover opacity-40"
           priority
