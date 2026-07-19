@@ -12,7 +12,7 @@ const CONTACT_DETAILS = [
   {
     icon: "📍",
     label: "Visit Us",
-    value: "25 bishop Gaul Avenue Belvedere Harare"
+    value: "Std No. 12986 Rochdale Street, Overspill, Epworth"
   },
   {
     icon: "📞",
