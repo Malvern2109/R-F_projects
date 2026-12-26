@@ -12,7 +12,7 @@ const CONTACT_DETAILS = [
   {
     icon: "📍",
     label: "Visit Us",
-    value: "Std No. 12986 Rochdale Street, Overspill, Epworth"
+    value: "2 Agnes Wilson Road"
   },
   {
     icon: "📞",
@@ -22,7 +22,7 @@ const CONTACT_DETAILS = [
   {
     icon: "✉️",
     label: "Email Us",
-    value: "rfprojects2@gmail.com",
+    value: "aluniteprojects3@gmail.com",
   },
   {
     icon: "🕐",
