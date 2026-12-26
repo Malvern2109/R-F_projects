@@ -113,16 +113,16 @@ export default function Footer() {
                   className="flex items-center gap-3 text-slate-400 hover:text-white transition-colors"
                 >
                   <span>📞</span>
-                  +263 785 148 773
+                  +263 714756138
                 </a>
               </li>
               <li>
                 <a
-                  href="mailto:aluniteprojects2@gmail.com"
+                  href="mailto:aluniteprojects3@gmail.com"
                   className="flex items-center gap-3 text-slate-400 hover:text-white transition-colors"
                 >
                   <span>✉️</span>
-                  rfprojects2@gmail.com
+                  aluniteprojects3@gmail.com
                 </a>
               </li>
               <li className="flex items-center gap-3">
